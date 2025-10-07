@@ -1,0 +1,5 @@
+{
+  "name": "Atiq-Animator",
+  "description": "An application to upload a 2D avatar image and animate it with AI. Describe an animation and the AI will generate a video while preserving the original art style.",
+  "requestFramePermissions": []
+}
